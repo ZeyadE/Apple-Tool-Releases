@@ -83,6 +83,51 @@
         "size": 30660,
         "sha256": "3603c584d9b9ee7a4b2b83d42bcb2d338f1674105ec969d9a7d61e4b37fc27c9"
       }
+    ],
+    "mac": [
+      {
+        "name": "Apple Order Automation.app",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/mac.app.tar.gz",
+        "size": 76203944,
+        "sha256": "0c2e1e04e525ee3024f3c53b01156b4bc239832368d186205129a35c89b972fa",
+        "archive": "tar.gz"
+      },
+      {
+        "name": "USER_GUIDE.txt",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/USER_GUIDE.txt",
+        "size": 30660,
+        "sha256": "3603c584d9b9ee7a4b2b83d42bcb2d338f1674105ec969d9a7d61e4b37fc27c9"
+      }
+    ],
+    "mac-regular": [
+      {
+        "name": "Apple Order Automation.app",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/mac.app.tar.gz",
+        "size": 76203944,
+        "sha256": "0c2e1e04e525ee3024f3c53b01156b4bc239832368d186205129a35c89b972fa",
+        "archive": "tar.gz"
+      },
+      {
+        "name": "USER_GUIDE.txt",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/USER_GUIDE.txt",
+        "size": 30660,
+        "sha256": "3603c584d9b9ee7a4b2b83d42bcb2d338f1674105ec969d9a7d61e4b37fc27c9"
+      }
+    ],
+    "mac-order-checker": [
+      {
+        "name": "Apple Order Automation.app",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/mac.app.tar.gz",
+        "size": 76203944,
+        "sha256": "0c2e1e04e525ee3024f3c53b01156b4bc239832368d186205129a35c89b972fa",
+        "archive": "tar.gz"
+      },
+      {
+        "name": "USER_GUIDE.txt",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/USER_GUIDE.txt",
+        "size": 30660,
+        "sha256": "3603c584d9b9ee7a4b2b83d42bcb2d338f1674105ec969d9a7d61e4b37fc27c9"
+      }
     ]
   }
 }
