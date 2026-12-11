@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "0.3.36",
-  "released": "2026-10-26",
+  "version": "0.3.37",
+  "released": "2026-12-11",
   "notes": [
-    "Proxy Handling Updates"
+    "Cancel Flow Updates"
   ],
   "builds": {
     "windows": [
       {
         "name": "app.exe",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/app.exe",
-        "size": 33319254,
-        "sha256": "472eff63acff879477ad630f293de8d4491526c235edd9b535c72a22f22166d3"
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/app.exe",
+        "size": 33319526,
+        "sha256": "e7e10c7500fb36a13a10b3a63c4ddcf3143f5463ceee0790d55e429005c21ce5"
       },
       {
         "name": "automation.exe",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/automation.exe",
-        "size": 129444864,
-        "sha256": "d81cd6c3d213da1385f961b80e13d9cc8863e871450a37f58aa2034b3d64c695"
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/automation.exe",
+        "size": 129478656,
+        "sha256": "6c21b00c8d3ae4843c95760fe0fab64d403300ff344d4d95369f4c92d48f60ff"
       },
       {
         "name": "login_worker.exe",
@@ -35,15 +35,15 @@
     "windows-regular": [
       {
         "name": "app.exe",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/app.exe",
-        "size": 33319254,
-        "sha256": "472eff63acff879477ad630f293de8d4491526c235edd9b535c72a22f22166d3"
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/app.exe",
+        "size": 33319526,
+        "sha256": "e7e10c7500fb36a13a10b3a63c4ddcf3143f5463ceee0790d55e429005c21ce5"
       },
       {
         "name": "automation.exe",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/automation.exe",
-        "size": 129444864,
-        "sha256": "d81cd6c3d213da1385f961b80e13d9cc8863e871450a37f58aa2034b3d64c695"
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/automation.exe",
+        "size": 129478656,
+        "sha256": "6c21b00c8d3ae4843c95760fe0fab64d403300ff344d4d95369f4c92d48f60ff"
       },
       {
         "name": "login_worker.exe",
@@ -61,15 +61,15 @@
     "windows-order-checker": [
       {
         "name": "app.exe",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/app.exe",
-        "size": 33319254,
-        "sha256": "472eff63acff879477ad630f293de8d4491526c235edd9b535c72a22f22166d3"
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/app.exe",
+        "size": 33319526,
+        "sha256": "e7e10c7500fb36a13a10b3a63c4ddcf3143f5463ceee0790d55e429005c21ce5"
       },
       {
         "name": "automation.exe",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/automation.exe",
-        "size": 129444864,
-        "sha256": "d81cd6c3d213da1385f961b80e13d9cc8863e871450a37f58aa2034b3d64c695"
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/automation.exe",
+        "size": 129478656,
+        "sha256": "6c21b00c8d3ae4843c95760fe0fab64d403300ff344d4d95369f4c92d48f60ff"
       },
       {
         "name": "login_worker.exe",
@@ -87,9 +87,9 @@
     "mac": [
       {
         "name": "Apple Order Automation.app",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/mac.app.tar.gz",
-        "size": 81305202,
-        "sha256": "de778c8a112e7236f2c21918dc4e8d47b88706f1540088f023740db7ffd680bb",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/mac.app.tar.gz",
+        "size": 76203944,
+        "sha256": "0c2e1e04e525ee3024f3c53b01156b4bc239832368d186205129a35c89b972fa",
         "archive": "tar.gz"
       },
       {
@@ -102,9 +102,9 @@
     "mac-regular": [
       {
         "name": "Apple Order Automation.app",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/mac.app.tar.gz",
-        "size": 81305202,
-        "sha256": "de778c8a112e7236f2c21918dc4e8d47b88706f1540088f023740db7ffd680bb",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/mac.app.tar.gz",
+        "size": 76203944,
+        "sha256": "0c2e1e04e525ee3024f3c53b01156b4bc239832368d186205129a35c89b972fa",
         "archive": "tar.gz"
       },
       {
@@ -117,9 +117,9 @@
     "mac-order-checker": [
       {
         "name": "Apple Order Automation.app",
-        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.36/mac.app.tar.gz",
-        "size": 81305202,
-        "sha256": "de778c8a112e7236f2c21918dc4e8d47b88706f1540088f023740db7ffd680bb",
+        "url": "https://github.com/ZeyadE/Apple-Tool-Releases/releases/download/v0.3.37/mac.app.tar.gz",
+        "size": 76203944,
+        "sha256": "0c2e1e04e525ee3024f3c53b01156b4bc239832368d186205129a35c89b972fa",
         "archive": "tar.gz"
       },
       {
